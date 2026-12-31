@@ -1,0 +1,20 @@
+@font-face { font-family: Hanken; src: url(hanken.woff2); font-weight: 100 900; unicode-range: U+0000-00FF, U+0152-0153, U+2000-206F, U+20AC; }
+@font-face { font-family: Hanken; src: url(hanken-etendu.woff2); font-weight: 100 900; unicode-range: U+0100-0151, U+0154-02FF, U+1E00-1EFF; }
+@font-face { font-family: Londrina; src: url(londrina.woff2); font-weight: 900; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 400 1.125rem/1.5 Hanken, Arial, sans-serif; color: #2a0310; background: #e4cdfb; }
+header { background: #6b0a2a; color: #fff; padding: 1.25rem max(1.25rem, calc(50vw - 22rem)) 2.5rem; border-bottom-right-radius: 90px; }
+nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+nav a { color: #fff; font-weight: 800; min-height: 44px; display: inline-flex; align-items: center; }
+nav a:first-child { color: #d8f24a; text-decoration: none; margin-right: auto; }
+h1 { font: 900 clamp(2.75rem, 11vw, 4.5rem)/.9 Londrina, Impact, sans-serif; color: #d8f24a; margin: 1.75rem 0 1rem; text-wrap: balance; }
+header p { font-size: 1.25rem; }
+main { padding: 1.75rem max(1.25rem, calc(50vw - 22rem)) 4rem; }
+h2 { font: 900 2.125rem/1 Londrina, Impact, sans-serif; color: #6b0a2a; margin: 2.75rem 0 .75rem; text-wrap: balance; }
+h3 { font-size: 1.125rem; font-weight: 800; margin: 1.5rem 0 .25rem; }
+p + p, ul, ol, ul + p { margin-top: .75rem; }
+main > h2:first-child { margin-top: .5rem; }
+ul, ol { padding-left: 1.25rem; }
+li + li { margin-top: .4rem; }
+a { color: #6b0a2a; text-underline-offset: 4px; overflow-wrap: anywhere; }
+mark { background: #f9600b; color: #2a0310; font-weight: 800; padding: 0 .25em; }
